@@ -181,9 +181,9 @@ def limiter_historique(channel_id: int):
 - [x] Gestion des erreurs (Ollama, timeout, limite de 2000 caractères)
 
 ## Images du projet
-<img width="1075" height="477" alt="image" src="https://github.com/user-attachments/assets/3b2692cd-40e5-48cd-a832-dce44a1f02d0" />
-<img width="1474" height="623" alt="image" src="https://github.com/user-attachments/assets/d34f49a1-b641-4a93-8ea4-af8275272fff" />
-<img width="1474" height="623" alt="image" src="https://github.com/user-attachments/assets/cd5a80c9-9da3-40ef-a635-ef2024067d1e" />
+<img width="1075" height="477" alt="chat between mei and Nathan" src="https://github.com/user-attachments/assets/3b2692cd-40e5-48cd-a832-dce44a1f02d0" />
+<img width="1341" height="669" alt="Ollama models" src="https://github.com/user-attachments/assets/0f80b205-4dd4-4482-b050-82adbf3518f1" />
+<img width="1474" height="623" alt="Discord dev portal bot config" src="https://github.com/user-attachments/assets/d34f49a1-b641-4a93-8ea4-af8275272fff" />
 
 
 
