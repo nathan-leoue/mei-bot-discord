@@ -179,3 +179,12 @@ def limiter_historique(channel_id: int):
 - [x] Historique séparé par salon, limité à 30 messages
 - [x] Reconnaissance des utilisateurs par ID Discord
 - [x] Gestion des erreurs (Ollama, timeout, limite de 2000 caractères)
+
+## Images du projet
+<img width="1075" height="477" alt="image" src="https://github.com/user-attachments/assets/3b2692cd-40e5-48cd-a832-dce44a1f02d0" />
+<img width="1474" height="623" alt="image" src="https://github.com/user-attachments/assets/d34f49a1-b641-4a93-8ea4-af8275272fff" />
+<img width="1474" height="623" alt="image" src="https://github.com/user-attachments/assets/cd5a80c9-9da3-40ef-a635-ef2024067d1e" />
+
+
+
+
